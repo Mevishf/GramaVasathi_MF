@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <!-- USER bubble (shown right-aligned) -->
+    <TextView
+        android:id="@+id/tvUserMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:background="#4A235A"
+        android:textColor="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginBottom="4dp"
+        android:maxWidth="260dp"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <!-- AI bubble (shown left-aligned) -->
+    <TextView
+        android:id="@+id/tvAiMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:background="#E8D5F5"
+        android:textColor="#4A235A"
+        android:padding="12dp"
+        android:layout_marginBottom="4dp"
+        android:maxWidth="260dp"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+</LinearLayout>

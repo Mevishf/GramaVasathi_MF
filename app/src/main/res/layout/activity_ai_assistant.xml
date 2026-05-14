@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF8F0">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#4A235A"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🤖 AI Homestay Assistant"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Powered by Gemini"
+            android:textSize="11sp"
+            android:textColor="#E8D5F5" />
+    </LinearLayout>
+
+    <!-- Intro banner -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="💡 Ask me anything about rural homestays — best villages, activities, travel tips, pricing advice..."
+        android:textSize="13sp"
+        android:textColor="#4A235A"
+        android:background="#F3E5F5"
+        android:padding="14dp"
+        android:textStyle="italic" />
+
+    <!-- Chat window (scrollable) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerChat"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"
+        android:clipToPadding="false" />
+
+    <!-- Quick Prompts -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="4dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPrompt1"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:text="Best villages?"
+                android:backgroundTint="#E8D5F5"
+                android:textColor="#4A235A"
+                android:textSize="11sp"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnPrompt2"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:text="Suggest activities"
+                android:backgroundTint="#E8D5F5"
+                android:textColor="#4A235A"
+                android:textSize="11sp"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnPrompt3"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:text="Budget tips"
+                android:backgroundTint="#E8D5F5"
+                android:textColor="#4A235A"
+                android:textSize="11sp"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnPrompt4"
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:text="What to pack?"
+                android:backgroundTint="#E8D5F5"
+                android:textColor="#4A235A"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Input Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:gravity="center_vertical"
+        android:elevation="4dp">
+
+        <EditText
+            android:id="@+id/etUserMessage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Ask about homestays..."
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text"
+            android:maxLines="3"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnSendMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Send"
+            android:backgroundTint="#4A235A"
+            android:textColor="#FFFFFF"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp" />
+    </LinearLayout>
+
+</LinearLayout>

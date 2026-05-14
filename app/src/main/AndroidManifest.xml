@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Internet permission required for Firebase and GenAI -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GramaVasathi">
+
+        <!-- Screen 1: Login (Launcher) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Screen 2: Home -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+
+        <!-- Screen 3: Host Checklist -->
+        <activity
+            android:name=".HostChecklistActivity"
+            android:exported="false" />
+
+        <!-- Screen 4: Add Homestay -->
+        <activity
+            android:name=".addhomestayActivity"
+            android:exported="false" />
+
+        <!-- Screen 5: Guest Browse + Filter -->
+        <activity
+            android:name=".GuestBrowseActivity"
+            android:exported="false" />
+
+        <!-- Screen 6: Booking -->
+        <activity
+            android:name=".BookingActivity"
+            android:exported="false" />
+
+        <!-- GenAI Chat Screen -->
+        <activity
+            android:name=".AiAssistantActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

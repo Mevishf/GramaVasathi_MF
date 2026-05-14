@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#FFF8F0">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌾 Welcome to Grama-Vasathi"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#4A235A"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Who are you?"
+        android:textSize="16sp"
+        android:textColor="#7D3C98"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnHost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🏡  I am a Host"
+        android:backgroundTint="#4A235A"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnGuest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🧳  I am a Guest"
+        android:backgroundTint="#7D3C98"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:padding="16dp"/>
+
+</LinearLayout>
